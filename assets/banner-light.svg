@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-labelledby="t d">
+<title id="t">Jatin Khanchi</title>
+<desc id="d">AI/ML student at Bennett University. A state machine reads the letters j, a, t, i, n along a red thread and accepts the word.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.thread{stroke-dasharray:100 100;animation:draw 10s ease-in-out infinite}
+.bead{offset-path:path("M80 252 C164 252 164 206 248 206 C332 206 332 252 416 252 C500 252 500 206 584 206 C668 206 668 252 752 252 C836 252 836 206 920 206");offset-distance:100%;offset-rotate:0deg;animation:run 10s ease-in-out infinite}
+.run{animation:fade 10s linear infinite}
+@keyframes draw{0%,4%{stroke-dashoffset:100}10%,13%{stroke-dashoffset:80}19%,22%{stroke-dashoffset:60}28%,31%{stroke-dashoffset:40}37%,40%{stroke-dashoffset:20}46%,100%{stroke-dashoffset:0}}
+@keyframes run{0%,4%{offset-distance:0%}10%,13%{offset-distance:20%}19%,22%{offset-distance:40%}28%,31%{offset-distance:60%}37%,40%{offset-distance:80%}46%,100%{offset-distance:100%}}
+@keyframes fade{0%{opacity:0}2%,94%{opacity:1}98%,100%{opacity:0}}
+.v1{animation:v1 10s linear infinite}@keyframes v1{0%,9%{opacity:0}11%,94%{opacity:1}98%,100%{opacity:0}}
+.v2{animation:v2 10s linear infinite}@keyframes v2{0%,18%{opacity:0}20%,94%{opacity:1}98%,100%{opacity:0}}
+.v3{animation:v3 10s linear infinite}@keyframes v3{0%,27%{opacity:0}29%,94%{opacity:1}98%,100%{opacity:0}}
+.v4{animation:v4 10s linear infinite}@keyframes v4{0%,36%{opacity:0}38%,94%{opacity:1}98%,100%{opacity:0}}
+.v5{animation:v5 10s linear infinite}@keyframes v5{0%,45%{opacity:0}47%,94%{opacity:1}98%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="998" height="318" rx="14" fill="#faf6ee" stroke="#e2d9c8" stroke-width="2"/>
+<text x="56" y="98" font-size="66" font-weight="750" letter-spacing="-2" fill="#1b2030">Jatin Khanchi</text>
+<text x="59" y="138" font-size="25" fill="#5c6375">B.Tech CSE (AI/ML), Bennett University</text>
+<path d="M22 252H50m-8-6 8 6-8 6" fill="none" stroke="#5c6375" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 252 C164 252 164 206 248 206 C332 206 332 252 416 252 C500 252 500 206 584 206 C668 206 668 252 752 252 C836 252 836 206 920 206" fill="none" stroke="#cfc5b2" stroke-width="3"/>
+<g class="run"><path class="thread" pathLength="100" d="M80 252 C164 252 164 206 248 206 C332 206 332 252 416 252 C500 252 500 206 584 206 C668 206 668 252 752 252 C836 252 836 206 920 206" fill="none" stroke="#d62f2b" stroke-width="5" stroke-linecap="round"/></g>
+<text class="m" x="164" y="205" text-anchor="middle" font-size="30" font-weight="700" fill="#5c6375">j</text><text class="m v1" x="164" y="205" text-anchor="middle" font-size="30" font-weight="700" fill="#d62f2b">j</text>
+<text class="m" x="332" y="205" text-anchor="middle" font-size="30" font-weight="700" fill="#5c6375">a</text><text class="m v2" x="332" y="205" text-anchor="middle" font-size="30" font-weight="700" fill="#d62f2b">a</text>
+<text class="m" x="500" y="205" text-anchor="middle" font-size="30" font-weight="700" fill="#5c6375">t</text><text class="m v3" x="500" y="205" text-anchor="middle" font-size="30" font-weight="700" fill="#d62f2b">t</text>
+<text class="m" x="668" y="205" text-anchor="middle" font-size="30" font-weight="700" fill="#5c6375">i</text><text class="m v4" x="668" y="205" text-anchor="middle" font-size="30" font-weight="700" fill="#d62f2b">i</text>
+<text class="m" x="836" y="205" text-anchor="middle" font-size="30" font-weight="700" fill="#5c6375">n</text><text class="m v5" x="836" y="205" text-anchor="middle" font-size="30" font-weight="700" fill="#d62f2b">n</text>
+<g class="run"><circle class="bead" r="7" fill="#1b2030" stroke="#d62f2b" stroke-width="3"/></g>
+<g class=""><circle cx="80" cy="252" r="23" fill="#faf6ee" stroke="#cfc5b2" stroke-width="3"/><text class="m" x="80" y="258" text-anchor="middle" font-size="17" font-weight="600" fill="#5c6375">q0</text></g>
+<g class="run"><circle cx="80" cy="252" r="23" fill="#d62f2b" stroke="#d62f2b" stroke-width="3"/><text class="m" x="80" y="258" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">q0</text></g>
+<g class=""><circle cx="248" cy="206" r="23" fill="#faf6ee" stroke="#cfc5b2" stroke-width="3"/><text class="m" x="248" y="212" text-anchor="middle" font-size="17" font-weight="600" fill="#5c6375">q1</text></g>
+<g class="v1"><circle cx="248" cy="206" r="23" fill="#d62f2b" stroke="#d62f2b" stroke-width="3"/><text class="m" x="248" y="212" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">q1</text></g>
+<g class=""><circle cx="416" cy="252" r="23" fill="#faf6ee" stroke="#cfc5b2" stroke-width="3"/><text class="m" x="416" y="258" text-anchor="middle" font-size="17" font-weight="600" fill="#5c6375">q2</text></g>
+<g class="v2"><circle cx="416" cy="252" r="23" fill="#d62f2b" stroke="#d62f2b" stroke-width="3"/><text class="m" x="416" y="258" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">q2</text></g>
+<g class=""><circle cx="584" cy="206" r="23" fill="#faf6ee" stroke="#cfc5b2" stroke-width="3"/><text class="m" x="584" y="212" text-anchor="middle" font-size="17" font-weight="600" fill="#5c6375">q3</text></g>
+<g class="v3"><circle cx="584" cy="206" r="23" fill="#d62f2b" stroke="#d62f2b" stroke-width="3"/><text class="m" x="584" y="212" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">q3</text></g>
+<g class=""><circle cx="752" cy="252" r="23" fill="#faf6ee" stroke="#cfc5b2" stroke-width="3"/><text class="m" x="752" y="258" text-anchor="middle" font-size="17" font-weight="600" fill="#5c6375">q4</text></g>
+<g class="v4"><circle cx="752" cy="252" r="23" fill="#d62f2b" stroke="#d62f2b" stroke-width="3"/><text class="m" x="752" y="258" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">q4</text></g>
+<g class=""><circle cx="920" cy="206" r="31" fill="#faf6ee" stroke="#cfc5b2" stroke-width="3"/><circle cx="920" cy="206" r="23" fill="#faf6ee" stroke="#cfc5b2" stroke-width="3"/><text class="m" x="920" y="212" text-anchor="middle" font-size="17" font-weight="600" fill="#5c6375">q5</text></g>
+<g class="v5"><circle cx="920" cy="206" r="31" fill="#faf6ee" stroke="#d62f2b" stroke-width="3"/><circle cx="920" cy="206" r="23" fill="#d62f2b" stroke="#d62f2b" stroke-width="3"/><text class="m" x="920" y="212" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">q5</text></g>
+<text class="m v5" x="920" y="268" text-anchor="middle" font-size="19" font-weight="600" fill="#d62f2b">accepted</text>
+</svg>
